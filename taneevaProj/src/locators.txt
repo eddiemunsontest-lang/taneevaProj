@@ -5,3 +5,4 @@ button_login = xpath://button[@type='submit']
 
 # Home page
 button_sign_out = xpath://a[@href='/en/sign-out']
+git --version
