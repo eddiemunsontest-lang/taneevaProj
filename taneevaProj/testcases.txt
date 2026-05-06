@@ -1,0 +1,44 @@
+#01 Valid login
+
+login = qa12vs@gmail.com
+password = Vs0120vs!a
+
+Pre-condition:
+1. Open browser
+
+Steps:
+1. Open login page https://argusdev.click/en/sign-in
+2. Enter <login> into input login on Login page
+3. Enter <password> into password login on Login page
+4. Click on button Log in on Login page
+
+Expected result:
+1. I see SignOut button
+2. I see Home page
+
+Post condition:
+1. Click on button SignOut on Home page
+
+#2 Invalid login
+login = qa12vs@gmail
+password = Vs0120vs!a
+
+Pre-condition:
+1. Open browser
+
+Steps:
+1. Open login page https://argusdev.click/en/sign-in
+2. Enter <login> into input login on Login page
+3. Enter <password> into password login on Login page
+4. Click on button Log in on Login page
+
+Expected result:
+1. I see error message "Please enter a valid email address"
+2. I see Login page
+3. I don't see SignOut button
+4. I don't see Home page
+
+Post condition:
+1. Close browser
+
+

@@ -1,0 +1,7 @@
+# Login page
+input_login = ".//input[@id='_r_1_']"
+password_login = ".//input[@id='_r_2_']"
+button_login = xpath://button[@type='submit']
+
+# Home page
+button_sign_out = xpath://a[@href='/en/sign-out']
