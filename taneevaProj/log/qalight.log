@@ -1,0 +1,22 @@
+2026-07-05 00:17:32   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was opened
+2026-07-05 00:17:33   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Site was opened
+2026-07-05 00:17:33   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was closed
+2026-07-05 00:38:56   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was opened
+2026-07-05 00:38:58   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Site was opened
+2026-07-05 00:38:58   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Username was entered in input Email
+2026-07-05 00:38:58   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Password was entered in input Password
+2026-07-05 00:38:58   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Button Log In was clicked
+2026-07-05 00:39:00   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was closed
+2026-07-05 00:41:21   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was opened
+2026-07-05 00:41:23   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Site was opened
+2026-07-05 00:41:23   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Username was entered in input Email
+2026-07-05 00:41:23   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Password was entered in input Password
+2026-07-05 00:41:23   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Button Log In was clicked
+2026-07-05 00:41:24   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was closed
+2026-07-05 01:13:22   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was opened
+2026-07-05 01:13:24   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Site was opened
+2026-07-05 01:13:24   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Username was entered in input Email
+2026-07-05 01:13:24   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Password was entered in input Password
+2026-07-05 01:13:24   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Button Log In was clicked
+2026-07-05 01:13:25   INFO [org.loginTests.LoginTestAllStepsInOneClass] :  element visible true
+2026-07-05 01:13:25   INFO [org.loginTests.LoginTestAllStepsInOneClass] : Browser was closed
